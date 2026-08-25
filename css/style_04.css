@@ -1,0 +1,18 @@
+#dti-01 {
+    text-align: center;
+    color: blue;
+}
+
+#dti-02 {
+    text-decoration: underline;
+    text-align: center;
+    color: #ff0000;
+}
+
+strong {
+    color: rgb(141, 7, 174);
+}
+
+div {
+    text-align: center;
+}
